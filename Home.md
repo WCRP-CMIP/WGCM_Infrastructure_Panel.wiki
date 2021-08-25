@@ -31,6 +31,12 @@ This will launch a local webserver (on port 4000 by default) and content will be
 Should you see errors talking about missing gems, try deleting the `Gemfile.lock` file and retrying.
 
 ## Notes on understanding web page set up
+
+### Theme
+
+I believe Jekyll allows switching between themes.
+I've picked up the bare minimum of additions from the [pages-themes/minimal theme](https://github.com/pages-themes/minimal), but there are many other options if required.
+
 ### Front matter
 [Front matter](https://jekyllrb.com/docs/front-matter/) on a markdown page is between `---`, e.g.
 ```
