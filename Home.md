@@ -22,15 +22,19 @@ If you do not have a conda installation, the simplest way to set one up is to do
 
     `gem install github-pages`
 
- 1. If all has gone well you should then be able to launch the jekyll web server using
+ 1. If all has gone well you should then be able to launch the jekyll web server by navigating to the `docs` directory of the repository and running
 
     `bundle exec jekyll server`
 
 This will launch a local webserver (on port 4000 by default) and content will be regenerated as files are modified/added
 
-Should you see errors talking about missing gems, try deleting the `Gemfile.lock` file and retrying.
+Should you see errors talking about missing gems, try deleting the `docs/Gemfile.lock` file and retrying.
 
 ## Notes on understanding web page set up
+
+### Structure
+
+The web pages are "served" from the /doc folder within the repository; all files used for these pages (including all the jekyll stuff) must be under this folder.
 
 ### Theme
 
@@ -52,7 +56,8 @@ The rank is used for the sort order in the side bar. All pages with this front m
 
 ### _layout/default.html
 
-This was constructed from the minimal template on a trial and error basis. In theory this should not need to be edited
+This was constructed from the minimal template on a trial and error basis. In theory this should not need to be edited, unless you are changing
+the structure of the s
 
 ### assets/css/style.scss
 
