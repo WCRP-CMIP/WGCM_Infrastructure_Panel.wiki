@@ -1,5 +1,4 @@
 # Developing the WIP web pages 
-*Work in progress*
 
 This page describes one way, possibly not the optimal one, for getting set up to develop changes to the WIP web pages. 
 The [Github pages](https://pages.github.com/) system we are working with is built upon [Jekyll](https://jekyllrb.com/), a Ruby based system for creating static Markdown based websites.
@@ -57,7 +56,9 @@ The rank is used for the sort order in the side bar. All pages with this front m
 ### _layout/default.html
 
 This was constructed from the minimal template on a trial and error basis. In theory this should not need to be edited, unless you are changing
-the structure of the s
+the structure of the side bar.
+
+**Note that changes made in #22 mean that only pages at the top level are included in the contents list**
 
 ### assets/css/style.scss
 
